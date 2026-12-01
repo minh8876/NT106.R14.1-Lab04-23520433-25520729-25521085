@@ -1,0 +1,34 @@
+# Visual Studio / .NET 8 Windows Forms
+**/bin/
+**/obj/
+.vs/
+.vscode/
+.idea/
+
+# User-specific IDE settings
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Build and test output
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.log
+
+# NuGet generated artifacts
+packages/
+*.nupkg
+*.snupkg
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local runtime data, if copied into project
+movies.json
+bookings.json
