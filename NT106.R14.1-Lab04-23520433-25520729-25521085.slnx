@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="bai01/bai01.csproj" Id="e075a829-bfa2-4c8a-b849-e6fa86088c7e" />
   <Project Path="bai05/bai05.csproj" />
   <Project Path="bai07/bai07.csproj" Id="27264839-c25f-4de8-a033-10f33c517d06" />
 </Solution>
