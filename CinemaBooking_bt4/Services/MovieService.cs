@@ -1,6 +1,7 @@
 using CinemaBooking.Models;
 using HtmlAgilityPack;
 using System.Net;
+using HapHtmlDocument = HtmlAgilityPack.HtmlDocument;
 namespace CinemaBooking.Services;
 public class MovieService
 {
@@ -14,7 +15,7 @@ public class MovieService
         response.EnsureSuccessStatusCode();
         var html = await response.Content.ReadAsStringAsync();
         progress?.Report(45);
-        var doc = new HtmlDocument();
+        var doc = new HapHtmlDocument();
         doc.LoadHtml(html);
         var result = new Dictionary<string, Movie>(StringComparer.OrdinalIgnoreCase);
         var links = doc.DocumentNode.SelectNodes("//a[@href]") ?? new HtmlNodeCollection(null);
