@@ -12,7 +12,7 @@ namespace bai07
 {
     public static class ApiService
     {
-        private const string BaseUrl = "https://nt106.uitiot.vn";
+        private const string BaseUrl = "http://localhost:5000";
         private static readonly HttpClient Client;
 
         public static string AccessToken { get; private set; }
